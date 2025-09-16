@@ -1,0 +1,11 @@
+C:\Visual Programming\form\form\bin\Debug\form.exe.config
+C:\Visual Programming\form\form\bin\Debug\form.exe
+C:\Visual Programming\form\form\bin\Debug\form.pdb
+C:\Visual Programming\form\form\obj\Debug\form.csproj.AssemblyReference.cache
+C:\Visual Programming\form\form\obj\Debug\form.FromMain.resources
+C:\Visual Programming\form\form\obj\Debug\form.Properties.Resources.resources
+C:\Visual Programming\form\form\obj\Debug\form.csproj.GenerateResource.cache
+C:\Visual Programming\form\form\obj\Debug\form.csproj.CoreCompileInputs.cache
+C:\Visual Programming\form\form\obj\Debug\form.exe
+C:\Visual Programming\form\form\obj\Debug\form.pdb
+C:\Visual Programming\form\form\obj\Debug\form.exe.config
